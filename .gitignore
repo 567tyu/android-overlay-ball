@@ -1,0 +1,4 @@
+build/
+.tmp-tool-results/
+*.o
+*.a
